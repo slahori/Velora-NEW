@@ -1,6 +1,6 @@
 # VELORA — GitHub Pages storefront
 
-A responsive storefront prototype for VELORA, using the finalized Canva wordmark and tagline: [open the logo](https://canva.link/3wdkmf9p3kx21do). It includes desktop/mobile styling, the provided fashion photographs, a 16-piece sample catalogue with product-specific mockup images, size selectors, category filters, search and sorting, a persistent shopping bag, a simulated checkout and starter policy pages.
+A responsive storefront prototype for VELORA. It includes desktop and mobile navigation, separate women’s and men’s collections, a new-in collection, product detail pages, an about page, a contact page, FAQs, a 16-piece sample catalogue, product photos, size selectors, collection search and sorting, a persistent browser bag, a simulated checkout, and starter policy pages.
 
 ## Run locally
 
@@ -8,34 +8,19 @@ Open `index.html` in a modern browser. No build step or package installation is 
 
 ## Deploy to GitHub Pages
 
-1. Create a GitHub repository and upload the **contents** of this folder to its root (or select the folder containing `index.html` in Pages settings).
-2. In the repository, open **Settings → Pages**.
-3. Under build and deployment, choose **Deploy from a branch**, select the main branch and `/ (root)`, then save.
-4. Wait for the Pages URL shown in Settings → Pages. All assets use relative paths, so a project site under `username.github.io/repository/` works.
+In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select the main branch and `/ (root)`, then save. The site uses relative asset paths and works under a project URL.
 
-## Before a public launch
+## Before accepting real orders
 
-- In `config.js`, set the real customer service email. Replace every bracketed placeholder in `privacy.html`, `terms.html` and `shipping-returns.html` with the legal business details and policies.
-- Confirm all product names, product photography, size availability and GBP prices. Catalogue values are illustrative placeholders, not an inventory feed or live offers.
-- Confirm image rights and any attribution requirements. The included photos are the four files supplied with the project; their original filenames identify the user-provided source labels.
-- Connect a real fulfilment/inventory system and a payment provider before accepting orders. The sample checkout validates fields and calculates an example total, then shows a simulated confirmation. It does not transmit or save checkout details, create an order, check stock or collect payment.
-- The contact form similarly prepares an email in the visitor's email app. For direct form submission, connect a backend or a form service and update the privacy notice.
-- Review the privacy, returns and terms pages with a qualified adviser for the actual business and customer territories. The policy text is starter content and does not replace legal advice.
+The catalogue, names, photos, sizes, prices, delivery rates, contact address and policy pages contain sample or starter content. Confirm those details and image rights before launch. The checkout is a demo: it does not create an order, check inventory, transmit customer details or take payment. Connect a payment provider and fulfilment/inventory system before accepting orders. The contact form opens the visitor’s email app and does not send directly from the site. Update the privacy notice if a backend or form service is added.
 
-## Included interactions
+## Pages and files
 
-- Men/Women navigation, mobile menu, collection filters, category chips, search, sorting and reset.
-- Product size selection required before adding an item.
-- Shopping bag with quantity controls, remove action, GBP subtotal, sample delivery calculation and persistent browser storage. The checkout form validates fields and shows a demo confirmation without transmitting customer details.
-- Contact form validation, required privacy acknowledgement and email enquiry draft.
-- Cookie/local-storage notice with a remembered dismissal; no analytics or advertising scripts are included.
-- Responsive product grid, navigation, hero, contact section and footer links.
-
-## Project files
-
-- `index.html` — storefront
-- `styles.css` — responsive design system and layout
-- `app.js` — catalogue and client-side interactions
-- `config.js` — contact email and basic site configuration
-- `privacy.html`, `terms.html`, `shipping-returns.html` — editable starter policy pages
-- `assets/` — the original supplied VELORA logo used unchanged in the site header, footer and favicon, plus local photos
+- `index.html` — homepage and complete sample catalogue
+- `women.html`, `men.html`, `new-in.html` — browsable collection pages
+- `product.html?id=...` — product detail pages for the sample catalogue
+- `about.html`, `contact.html`, `faq.html` — supporting pages
+- `products.js`, `pages.js`, `site-shell.js` — shared catalogue and page behavior
+- `styles.css` — shared responsive design
+- `privacy.html`, `terms.html`, `shipping-returns.html` — starter policy pages
+- `assets/` — VELORA logo and provided photography

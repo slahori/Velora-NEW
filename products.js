@@ -1,0 +1,18 @@
+window.VELORA_PRODUCTS=[
+ {id:"m-tee",audience:"men",name:"Everyday Cotton Tee",category:"T-Shirts",price:28,image:"assets/men-tshirts.png",alt:"Model wearing a black men's T-shirt",tag:"EVERYDAY",sizes:["S","M","L","XL","XXL"]},
+ {id:"m-shirt",audience:"men",name:"Oxford Button-Down",category:"Shirts",price:46,image:"assets/men-shirts.png",alt:"Model wearing a white men's shirt",tag:"BESTSELLER",sizes:["S","M","L","XL","XXL"]},
+ {id:"m-polo",audience:"men",name:"The Weekend Polo",category:"Polo Shirts",price:39,image:"assets/men-polo-shirts.png",alt:"Model wearing a beige men's polo shirt",tag:"NEW IN",sizes:["S","M","L","XL","XXL"]},
+ {id:"m-jacket",audience:"men",name:"City Tailored Jacket",category:"Jackets & Coats",price:118,image:"assets/men-jackets-coats.png",alt:"Model wearing a tan men's jacket",tag:"NEW IN",sizes:["S","M","L","XL","XXL"]},
+ {id:"m-suit",audience:"men",name:"Modern Navy Suit",category:"Suits",price:265,image:"assets/men-suit.png",alt:"Model wearing a navy men's suit",tag:"OCCASION",sizes:["36R","38R","40R","42R","44R","46R"]},
+ {id:"m-hoodie",audience:"men",name:"Relaxed Loopback Hoodie",category:"Hoodies and Sweatshirts",price:62,image:"assets/men-hoodie.png",alt:"Model wearing a navy men's hoodie",tag:"EASY LAYER",sizes:["S","M","L","XL","XXL"]},
+ {id:"m-shorts",audience:"men",name:"Easy Day Shorts",category:"Shorts",price:36,image:"assets/men-shorts.png",alt:"Model wearing a light casual shirt and shorts",tag:"WEEKEND",sizes:["S","M","L","XL","XXL"]},
+ {id:"m-active",audience:"men",name:"Active Stretch Tee",category:"Activewear",price:34,image:"assets/men-activewear.png",alt:"Model wearing black men's activewear",tag:"MOVE EASY",sizes:["S","M","L","XL","XXL"]},
+ {id:"w-dress",audience:"women",name:"Sculpted Midi Dress",category:"Dresses",price:84,image:"assets/women-dress.png",alt:"Model wearing a black women's dress",tag:"OCCASION",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-top",audience:"women",name:"The Everyday Top",category:"Tops",price:38,image:"assets/women-tops.png",alt:"Model wearing a yellow sleeveless women's top",tag:"EASY TO WEAR",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-jacket",audience:"women",name:"Soft Structure Blazer",category:"Jackets & Coats",price:128,image:"assets/women-jackets-coats.png",alt:"Model wearing a light women's coat",tag:"TAILORED",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-hoodie",audience:"women",name:"Cropped Weekend Hoodie",category:"Hoodies & Sweatshirts",price:58,image:"assets/women-hoodies-sweatshirts.png",alt:"Model wearing a pale pink women's hoodie",tag:"BOLD COLOUR",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-shirt",audience:"women",name:"Cotton Poplin Blouse",category:"Shirts & Blouses",price:52,image:"assets/women-shirts-blouses.png",alt:"Model wearing a white women's blouse",tag:"NEW IN",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-active",audience:"women",name:"Move With You Leggings",category:"Activewear",price:49,image:"assets/women-activewear.png",alt:"Model wearing black women's activewear",tag:"MOVE EASY",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-skirt",audience:"women",name:"Fluid Pleat Midi Skirt",category:"Skirts",price:64,image:"assets/women-skirts.png",alt:"Model wearing a yellow women's skirt",tag:"VERSATILE",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]},
+ {id:"w-jumpsuit",audience:"women",name:"One-and-Done Jumpsuit",category:"Jumpsuits & Playsuits",price:92,image:"assets/women-jumpsuits-playsuits.png",alt:"Model wearing a green women's jumpsuit",tag:"EASY OCCASION",sizes:["UK 8","UK 10","UK 12","UK 14","UK 16","UK 18"]}
+];
